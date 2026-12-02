@@ -70,6 +70,7 @@ Runnable examples live under [`language/dart/examples`](language/dart/examples).
 | [live-model](language/dart/examples/live-model) | This example connects the Dart Core to an OpenAI-compatible endpoint through `OpenAICompatibleModel` and registers one low-risk `get_time` tool with a small JSON Schema. The policy allows only `model.generate` and the `get_time` `tool.invoke`; the tool scope is `["get_time"]`. |
 | [mcp](language/dart/examples/mcp) | This example uses a caller-owned in-process transport with the Dart MCP client. |
 | [provider-fallback](language/dart/examples/provider-fallback) | This example calls a fallback only after the primary fails and preserves the primary failure when both fail. |
+| [remote-workspace](language/dart/examples/remote-workspace) |  |
 | [representative-chain](language/dart/examples/representative-chain) | This deterministic example exercises the same application seams as the Go representative chain without a live provider: |
 | [retry](language/dart/examples/retry) | This example retries a transient failure with a bounded attempt count and keeps the exhausted failure state. |
 | [service](language/dart/examples/service) | This example defines a transport-neutral request handler with health, principal, and run cases. |
