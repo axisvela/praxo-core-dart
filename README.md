@@ -8,7 +8,7 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 | --- | --- |
 | Package | `praxo_core` |
 | Registry | [pub.dev](https://pub.dev/packages/praxo_core/versions/0.12.2) |
-| Install | `dart pub add praxo_core:0.12.2` |
+| Install | `dart pub add praxo_core` |
 | Source version | `0.13.0` |
 | Published version | `0.12.2` |
 | Publication status | published 0.12.2; source tag dart/v0.13.0 |
@@ -27,7 +27,7 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 Install the published package:
 
 ```bash
-dart pub add praxo_core:0.12.2
+dart pub add praxo_core
 ```
 
 ```dart
