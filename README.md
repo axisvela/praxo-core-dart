@@ -7,12 +7,12 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 | Field | Value |
 | --- | --- |
 | Package | `praxo_core` |
-| Registry | [pub.dev](https://pub.dev/packages/praxo_core/versions/0.12.2) |
+| Registry | [pub.dev](https://pub.dev/packages/praxo_core) |
 | Install | `dart pub add praxo_core` |
-| Source version | `0.13.0` |
-| Published version | `0.12.2` |
-| Publication status | published 0.12.2; source tag dart/v0.13.0 |
-| Canonical source tag | [`dart/v0.13.0`](https://github.com/axisvela/praxo-core/tree/dart/v0.13.0) |
+| Current version | `0.14.0` |
+| Registry publication | published |
+| Publication status | published 0.12.2; source tag dart/v0.14.0 |
+| Canonical source tag | [`dart/v0.14.0`](https://github.com/axisvela/praxo-core/tree/dart/v0.14.0) |
 | Tier | Core |
 | Contract | `SPEC_VERSION` `0.3.0` |
 | Documentation | https://axisvela.github.io/praxo-core/languages/dart/ |
@@ -24,7 +24,7 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 
 ## Quick start
 
-Install the published package:
+Install the package:
 
 ```bash
 dart pub add praxo_core
