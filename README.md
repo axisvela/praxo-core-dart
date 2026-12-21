@@ -51,7 +51,7 @@ See the [full Dart README](language/dart/README.md) for complete installation, b
 | Gemini model | native | `GeminiModel`; `generateStream` reassembles Gemini SSE |
 | MCP client | native | `McpClient`; stdio, plus `McpStreamableHttpTransport` for Streamable HTTP 2025-03-26 |
 | Harmovela sink | native | `HarmovelaSink` |
-| OpenTelemetry sink | native (transport seam) | `OtelSink`; caller supplies `OtelTransport` |
+| OpenTelemetry sink | native (transport seam) | `OtelSink` and `OtelMetrics`; caller supplies `OtelTransport` |
 | Subagent delegation | native (synchronous seam) | `SubagentManager.run`; no asynchronous manager |
 | Retriever | native | `Document`, `FuncRetriever`, `retrieveDocuments` |
 
