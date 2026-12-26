@@ -9,10 +9,10 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 | Package | `praxo_core` |
 | Registry | [pub.dev](https://pub.dev/packages/praxo_core) |
 | Install | `dart pub add praxo_core` |
-| Current version | `0.20.0` |
+| Current version | `0.21.0` |
 | Registry publication | published |
-| Publication status | published 0.20.0; source tag dart/v0.20.0 |
-| Canonical source tag | [`dart/v0.20.0`](https://github.com/axisvela/praxo-core/tree/dart/v0.20.0) |
+| Publication status | published 0.20.0; source tag dart/v0.21.0 |
+| Canonical source tag | [`dart/v0.21.0`](https://github.com/axisvela/praxo-core/tree/dart/v0.21.0) |
 | Tier | Core |
 | Contract | `SPEC_VERSION` `0.4.0` |
 | Documentation | https://axisvela.github.io/praxo-core/languages/dart/ |
@@ -112,6 +112,8 @@ Run the checks from `language/dart`:
 dart run conformance/run.dart
 python api-snapshot.py --check
 dart run test/run.dart
+dart run test/spec04.dart
+python test/run_spec04_artifact_consumer.py
 ```
 
 This mirror contains the language source and the shared `spec/` vectors, so the implementation can be built and tested here. See [`language/dart/README.md`](language/dart/README.md) for the exact commands. The monorepo CI runs conformance, API snapshot, and native tests for this implementation.
