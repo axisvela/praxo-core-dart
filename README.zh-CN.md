@@ -11,12 +11,12 @@ PRAXO-CORE（praxo-core、praxocore）是一个可嵌入、MIT 许可的 Agent �
 | 包名 | `praxo_core` |
 | 注册表 | [pub.dev](https://pub.dev/packages/praxo_core) |
 | 安装 | `dart pub add praxo_core` |
-| 当前源码版本 | `0.22.0` |
+| 当前源码版本 | `0.23.0` |
 | 注册表发布 | 已发布 |
-| 发布状态 | published 0.22.0; source tag dart/v0.22.0 |
-| 规范源码标签 | [`dart/v0.22.0`](https://github.com/axisvela/praxo-core/tree/dart/v0.22.0) |
+| 发布状态 | published 0.22.0; source tag dart/v0.23.0 |
+| 规范源码标签 | `dart/v0.23.0`（暂存，尚未创建） |
 | 层级 | Core |
-| 契约 | `SPEC_VERSION` `0.4.0` |
+| 契约 | `SPEC_VERSION` `0.5.0` |
 | 文档 | [中文文档](https://axisvela.github.io/praxo-core/zh-CN/languages/dart/) / [English](https://axisvela.github.io/praxo-core/languages/dart/) |
 | 许可证 | MIT |
 
@@ -40,7 +40,7 @@ dart pub add praxo_core
 | MCP client | native | `McpClient`; stdio, plus `McpStreamableHttpTransport` for Streamable HTTP 2025-03-26; loopback coverage includes session/protocol headers, SSE, DELETE, redirect refusal, 8 MiB response bound and header/body timeouts |
 | Harmovela sink | native | `HarmovelaSink`; synchronous default transport fails closed with `HARMOVELA_HTTP`; inject a bounded transport |
 | OpenTelemetry sink | native (transport seam) | `OtelSink` and `OtelMetrics`; caller supplies `OtelTransport`; synchronous default transport fails closed with `OTEL_HTTP` |
-| Subagent delegation | native (synchronous seam) | `SubagentManager.run`; no asynchronous manager |
+| Subagent delegation | native (governed) | `Contract04Delegation` inherited policy, frozen scope, depth and shared budgets; legacy `SubagentManager` removed |
 | Retriever | native | `Document`, `FuncRetriever`, `retrieveDocuments` |
 
 ## 示例与教程

@@ -1,6 +1,6 @@
 # PRAXO-CORE for Dart
 
-PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framework. PRAXO-CORE is an embeddable, MIT-licensed agent framework. This package is its native Dart Core: an agent loop with tool registration and dispatch, policy hooks, typed events, memory, checkpoints, context budgets, middleware, OTel and Harmovela sinks, MCP, retriever and synchronous delegation seams, JSON Schema validation, and plugin manifest parsing. It runs in-process and does not require a hosted service.
+PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framework. PRAXO-CORE is an embeddable, MIT-licensed agent framework. This package is its native Dart Core: an agent loop with tool registration and dispatch, policy hooks, typed events, memory, checkpoints, context budgets, middleware, OTel and Harmovela sinks, MCP, retriever and governed delegation, JSON Schema validation, and plugin manifest parsing. It runs in-process and does not require a hosted service.
 
 ## At a glance
 
@@ -9,12 +9,12 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 | Package | `praxo_core` |
 | Registry | [pub.dev](https://pub.dev/packages/praxo_core) |
 | Install | `dart pub add praxo_core` |
-| Current version | `0.22.0` |
+| Current version | `0.23.0` |
 | Registry publication | published |
-| Publication status | published 0.22.0; source tag dart/v0.22.0 |
-| Canonical source tag | [`dart/v0.22.0`](https://github.com/axisvela/praxo-core/tree/dart/v0.22.0) |
+| Publication status | published 0.22.0; source tag dart/v0.23.0 |
+| Canonical source tag | `dart/v0.23.0` (staged, not created) |
 | Tier | Core |
-| Contract | `SPEC_VERSION` `0.4.0` |
+| Contract | `SPEC_VERSION` `0.5.0` |
 | Documentation | https://axisvela.github.io/praxo-core/languages/dart/ |
 | License | MIT |
 
@@ -52,7 +52,7 @@ See the [full Dart README](language/dart/README.md) for complete installation, b
 | MCP client | native | `McpClient`; stdio, plus `McpStreamableHttpTransport` for Streamable HTTP 2025-03-26; loopback coverage includes session/protocol headers, SSE, DELETE, redirect refusal, 8 MiB response bound and header/body timeouts |
 | Harmovela sink | native | `HarmovelaSink`; synchronous default transport fails closed with `HARMOVELA_HTTP`; inject a bounded transport |
 | OpenTelemetry sink | native (transport seam) | `OtelSink` and `OtelMetrics`; caller supplies `OtelTransport`; synchronous default transport fails closed with `OTEL_HTTP` |
-| Subagent delegation | native (synchronous seam) | `SubagentManager.run`; no asynchronous manager |
+| Subagent delegation | native (governed) | `Contract04Delegation` inherited policy, frozen scope, depth and shared budgets; legacy `SubagentManager` removed |
 | Retriever | native | `Document`, `FuncRetriever`, `retrieveDocuments` |
 
 ## Examples
@@ -61,7 +61,7 @@ Runnable examples live under [`language/dart/examples`](language/dart/examples).
 
 | Example | What it shows |
 | --- | --- |
-| [advanced-delegation](language/dart/examples/advanced-delegation) | This example shows an application-level parent/child agent pattern combined with six governance negative checks. |
+| [advanced-delegation](language/dart/examples/advanced-delegation) | This example shows governed `Contract04Delegation` parent/child delegation combined with six governance negative checks. |
 | [checkpoint](language/dart/examples/checkpoint) | This example uses the Dart Core checkpoint allowlist for a registered payload round trip. |
 | [consumer](language/dart/examples/consumer) | This example uses the source Dart Core with a deterministic model, one registered `record` tool, an explicit tool scope, and a policy that permits only the `public` target. It does not use a network or a live model. |
 | [event-sink](language/dart/examples/event-sink) | This example uses Dart Core sink composition to fan out events and filter the tool-only stream. |
